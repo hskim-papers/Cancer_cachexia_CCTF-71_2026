@@ -1,0 +1,72 @@
+category,gene
+Chemokines (CC/CXC),CCL11
+Chemokines (CC/CXC),CCL15
+Chemokines (CC/CXC),CCL18
+Chemokines (CC/CXC),CCL19
+Chemokines (CC/CXC),CCL20
+Chemokines (CC/CXC),CCL22
+Chemokines (CC/CXC),CCL24
+Chemokines (CC/CXC),CCL26
+Chemokines (CC/CXC),CCL28
+Chemokines (CC/CXC),CCL3
+Chemokines (CC/CXC),CCL3L3
+Chemokines (CC/CXC),CCL4
+Chemokines (CC/CXC),CCL4L2
+Chemokines (CC/CXC),CCL5
+Chemokines (CC/CXC),CXCL1
+Chemokines (CC/CXC),CXCL10
+Chemokines (CC/CXC),CXCL13
+Chemokines (CC/CXC),CXCL14
+Chemokines (CC/CXC),CXCL17
+Chemokines (CC/CXC),CXCL3
+Chemokines (CC/CXC),CXCL5
+Chemokines (CC/CXC),CXCL6
+Chemokines (CC/CXC),CXCL8
+Chemokines (CC/CXC),CXCL9
+Chemokines (CC/CXC),PF4
+IL / IL-6-family cytokines and receptors,IL11
+IL / IL-6-family cytokines and receptors,IL1RN
+IL / IL-6-family cytokines and receptors,IL23A
+IL / IL-6-family cytokines and receptors,IL6
+IL / IL-6-family cytokines and receptors,IL7
+IL / IL-6-family cytokines and receptors,LIF
+IL / IL-6-family cytokines and receptors,OSM
+IL / IL-6-family cytokines and receptors,IL12RB1
+IL / IL-6-family cytokines and receptors,IL13RA1
+IL / IL-6-family cytokines and receptors,IL15RA
+IL / IL-6-family cytokines and receptors,IL17RA
+IL / IL-6-family cytokines and receptors,IL17RE
+IL / IL-6-family cytokines and receptors,IL1RAP
+IL / IL-6-family cytokines and receptors,IL20RA
+IL / IL-6-family cytokines and receptors,IL2RB
+IL / IL-6-family cytokines and receptors,IL3RA
+IL / IL-6-family cytokines and receptors,IL4R
+IL / IL-6-family cytokines and receptors,IL7R
+IL / IL-6-family cytokines and receptors,OSMR
+TNF / TNFR superfamily,TNFSF11
+TNF / TNFR superfamily,FAS
+TNF / TNFR superfamily,TNFRSF11A
+TNF / TNFR superfamily,TNFRSF11B
+TNF / TNFR superfamily,TNFRSF12A
+TNF / TNFR superfamily,TNFRSF14
+TNF / TNFR superfamily,TNFRSF18
+TNF / TNFR superfamily,TNFRSF1A
+TNF / TNFR superfamily,TNFRSF1B
+TNF / TNFR superfamily,TNFRSF25
+TNF / TNFR superfamily,TNFRSF6B
+TGF-β / BMP / activin superfamily,BMP2
+TGF-β / BMP / activin superfamily,BMP4
+TGF-β / BMP / activin superfamily,BMP7
+TGF-β / BMP / activin superfamily,GDF11
+TGF-β / BMP / activin superfamily,INHBA
+TGF-β / BMP / activin superfamily,INHBB
+TGF-β / BMP / activin superfamily,TGFB1
+TGF-β / BMP / activin superfamily,TGFB2
+TGF-β / BMP / activin superfamily,TGFB3
+TGF-β / BMP / activin superfamily,ACVR1
+TGF-β / BMP / activin superfamily,TGFBR1
+CSF / IFN / other receptors,CSF2
+CSF / IFN / other receptors,CD4
+CSF / IFN / other receptors,CSF1R
+CSF / IFN / other receptors,CSF2RA
+CSF / IFN / other receptors,IFNAR1

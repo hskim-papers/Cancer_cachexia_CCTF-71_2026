@@ -1,0 +1,131 @@
+tissue,cell_type,original_annotation,cell_count
+Colon,Tumor epithelial,Epithelial cells; CMS1,758
+Colon,Tumor epithelial,Epithelial cells; CMS2,620
+Colon,Tumor epithelial,Epithelial cells; CMS3,804
+Colon,Tumor epithelial,Epithelial cells; CMS4,30
+Colon,Fibroblasts,Stromal cells; Myofibroblasts,778
+Colon,Fibroblasts,Stromal cells; Stromal 1,159
+Colon,Fibroblasts,Stromal cells; Stromal 2,9
+Colon,Fibroblasts,Stromal cells; Stromal 3,336
+Colon,Myeloid,Mast cells; Mast cells,78
+Colon,Myeloid,Myeloids; Anti-inflammatory,122
+Colon,Myeloid,Myeloids; Pro-inflammatory,230
+Colon,Myeloid,Myeloids; Proliferating,119
+Colon,Myeloid,Myeloids; SPP1+A,54
+Colon,Myeloid,Myeloids; SPP1+B,298
+Colon,Myeloid,Myeloids; Unknown,55
+Colon,Myeloid,Myeloids; cDC,51
+Colon,T/NK,T cells; CD4+ T cells,654
+Colon,T/NK,T cells; CD8+ T cells,384
+Colon,T/NK,T cells; NK cells,80
+Colon,T/NK,T cells; Regulatory T cells,577
+Colon,T/NK,T cells; T follicular helper cells,85
+Colon,T/NK,T cells; T helper 17 cells,31
+Colon,T/NK,T cells; Unknown,120
+Colon,T/NK,T cells; gamma delta T cells,6
+Colon,B cell,B cells; CD19+CD20+ B,470
+Colon,B cell,B cells; IgA+ Plasma,159
+Colon,B cell,B cells; IgG+ Plasma,84
+Colon,B cell,B cells; Unknown,12
+Colon,B cell,B cells; Unspecified Plasma,52
+Colon,Endothelial,Stromal cells; Lymphatic ECs,37
+Colon,Endothelial,Stromal cells; Stalk-like ECs,225
+Colon,Endothelial,Stromal cells; Tip-like ECs,353
+Head and neck,Tumor epithelial,Malignant.cells,4829
+Head and neck,Fibroblasts,Fibroblasts,1828
+Head and neck,Myeloid,Dendritic.cells,960
+Head and neck,Myeloid,Macrophages,3169
+Head and neck,Myeloid,Mast.cells,210
+Head and neck,T/NK,T.cells,7996
+Head and neck,B cell,B_Plasma.cells,3689
+Head and neck,Endothelial,Endothelial.cells,392
+Lung,Tumor epithelial,Epithelial cells; Epithelial cells; Malignant cells,6400
+Lung,Tumor epithelial,Epithelial cells; Epithelial cells; tS1,3270
+Lung,Tumor epithelial,Epithelial cells; Epithelial cells; tS2,3018
+Lung,Tumor epithelial,Epithelial cells; Epithelial cells; tS3,64
+Lung,Fibroblasts,Fibroblasts; Fibroblasts; COL13A1+ matrix FBs,716
+Lung,Fibroblasts,Fibroblasts; Fibroblasts; COL14A1+ matrix FBs,390
+Lung,Fibroblasts,Fibroblasts; Fibroblasts; Myofibroblasts,297
+Lung,Fibroblasts,Fibroblasts; Fibroblasts; Undetermined,114
+Lung,Myeloid,MAST cells; MAST cells; MAST,1809
+Lung,Myeloid,Myeloid cells; Myeloid cells; Activated DCs,157
+Lung,Myeloid,Myeloid cells; Myeloid cells; Alveolar Mac,1376
+Lung,Myeloid,Myeloid cells; Myeloid cells; CD141+ DCs,99
+Lung,Myeloid,Myeloid cells; Myeloid cells; CD163+CD14+ DCs,731
+Lung,Myeloid,Myeloid cells; Myeloid cells; CD1c+ DCs,560
+Lung,Myeloid,Myeloid cells; Myeloid cells; CD207+CD1a+ LCs,88
+Lung,Myeloid,Myeloid cells; Myeloid cells; Monocytes,1138
+Lung,Myeloid,Myeloid cells; Myeloid cells; Pleural Mac,34
+Lung,Myeloid,Myeloid cells; Myeloid cells; Undetermined,679
+Lung,Myeloid,Myeloid cells; Myeloid cells; mo-Mac,5138
+Lung,Myeloid,Myeloid cells; Myeloid cells; pDCs,123
+Lung,T/NK,NK cells; T/NK cells; CD4+ Th,1
+Lung,T/NK,NK cells; T/NK cells; CD8 low T,11
+Lung,T/NK,NK cells; T/NK cells; Cytotoxic CD8+ T,32
+Lung,T/NK,NK cells; T/NK cells; Exhausted CD8+ T,1
+Lung,T/NK,NK cells; T/NK cells; NK,815
+Lung,T/NK,NK cells; T/NK cells; Undetermined,11
+Lung,T/NK,T lymphocytes; T/NK cells; CD4+ Th,3823
+Lung,T/NK,T lymphocytes; T/NK cells; CD8 low T,1116
+Lung,T/NK,T lymphocytes; T/NK cells; CD8+/CD4+ Mixed Th,2470
+Lung,T/NK,T lymphocytes; T/NK cells; Cytotoxic CD8+ T,676
+Lung,T/NK,T lymphocytes; T/NK cells; Exhausted CD8+ T,2158
+Lung,T/NK,T lymphocytes; T/NK cells; Exhausted Tfh,394
+Lung,T/NK,T lymphocytes; T/NK cells; NK,330
+Lung,T/NK,T lymphocytes; T/NK cells; Naive CD4+ T,2153
+Lung,T/NK,T lymphocytes; T/NK cells; Naive CD8+ T,308
+Lung,T/NK,T lymphocytes; T/NK cells; Treg,1954
+Lung,T/NK,T lymphocytes; T/NK cells; Undetermined,315
+Lung,B cell,B lymphocytes; B lymphocytes; Follicular B cells,3962
+Lung,B cell,B lymphocytes; B lymphocytes; GC B cells in the DZ,71
+Lung,B cell,B lymphocytes; B lymphocytes; GC B cells in the LZ,92
+Lung,B cell,B lymphocytes; B lymphocytes; GrB-secreting B cells,1
+Lung,B cell,B lymphocytes; B lymphocytes; MALT B cells,1176
+Lung,B cell,B lymphocytes; B lymphocytes; Plasma cells,341
+Lung,B cell,B lymphocytes; B lymphocytes; Undetermined,138
+Lung,Endothelial,Endothelial cells; Endothelial cells; EPCs,8
+Lung,Endothelial,Endothelial cells; Endothelial cells; Lymphatic ECs,73
+Lung,Endothelial,Endothelial cells; Endothelial cells; Stalk-like ECs,103
+Lung,Endothelial,Endothelial cells; Endothelial cells; Tip-like ECs,168
+Lung,Endothelial,Endothelial cells; Endothelial cells; Tumor ECs,274
+Lung,Endothelial,Fibroblasts; Endothelial cells; EPCs,2
+Lung,Endothelial,Fibroblasts; Endothelial cells; Lymphatic ECs,1
+Lung,Endothelial,Fibroblasts; Endothelial cells; Tumor ECs,16
+Pancreas,Tumor epithelial,Ductal cell type 2,11315
+Pancreas,Fibroblasts,Fibroblast cell,5802
+Pancreas,Myeloid,Macrophage cell,4802
+Pancreas,T/NK,T cell,3616
+Pancreas,B cell,B cell,2416
+Pancreas,Endothelial,Endothelial cell,5134
+Stomach,Tumor epithelial,Epithelial; EPiInt 1,2930
+Stomach,Tumor epithelial,Epithelial; EPiInt 2,3488
+Stomach,Tumor epithelial,Epithelial; EpiC1,1102
+Stomach,Tumor epithelial,Epithelial; EpiC2,1772
+Stomach,Tumor epithelial,Epithelial; EpiC3,4789
+Stomach,Tumor epithelial,Epithelial; EpiPit1,2278
+Stomach,Tumor epithelial,Epithelial; EpiPit2,3426
+Stomach,Fibroblasts,Fibroblast; STF1,1435
+Stomach,Fibroblasts,Fibroblast; STF3,5140
+Stomach,Myeloid,Dendritic; MYD,1402
+Stomach,Myeloid,Macrophage; MYM1,2520
+Stomach,Myeloid,Macrophage; MYM2,3116
+Stomach,Myeloid,Macrophage; MYM3,4083
+Stomach,Myeloid,Mast; MYMAST,3084
+Stomach,T/NK,NK_cell; LNK1,6712
+Stomach,T/NK,NK_cell; LNK2,5914
+Stomach,T/NK,NK_cell; LNK3,4049
+Stomach,T/NK,NK_cell; LT4,3576
+Stomach,T/NK,T_cell; LNK4,3134
+Stomach,T/NK,T_cell; LPT,1308
+Stomach,T/NK,T_cell; LT1,1693
+Stomach,T/NK,T_cell; LT2,7931
+Stomach,T/NK,T_cell; LT3,5489
+Stomach,T/NK,T_cell; LT5,4500
+Stomach,B cell,B_cell; LB,4849
+Stomach,B cell,B_cell; PL1,2163
+Stomach,B cell,B_cell; PL2,5303
+Stomach,B cell,B_cell; PL3,663
+Stomach,B cell,B_cell; PL4,5640
+Stomach,B cell,B_cell; PL5,2993
+Stomach,Endothelial,Endothelial; STE1,2808
+Stomach,Endothelial,Endothelial; STE2,2497

@@ -1,0 +1,9 @@
+cohort,subtype_1,subtype_2
+COAD,CMS1,CMS2
+COAD,CMS4,CMS2
+HNSC,Mesenchymal,Classical
+LUAD,PI,PP
+PAAD,Immunogenic,Progenitor
+PAAD,ADEX,Progenitor
+STAD,EBV,CIN
+STAD,MSI,CIN

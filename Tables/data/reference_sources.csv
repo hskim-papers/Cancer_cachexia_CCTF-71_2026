@@ -1,0 +1,7 @@
+Cancer type,Accession,Reference eligibility
+Colon adenocarcinoma,"GSE144735
+(KUL3)","Class = Tumor; fibroblasts include Myofibroblasts and Stromal 1, Stromal 2 and Stromal 3."
+Head and neck squamous cell carcinoma,GSE181919,tissue.type = CA; assignment follows cell.type.
+Lung adenocarcinoma,GSE131907,"Sample_Origin = tLung or tL/B; assignment follows Cell_type.refined, with Cell_subtype exclusions."
+Pancreatic ductal adenocarcinoma,CRA001160,Original all_celltype.txt annotations; eligible cells from 24 tumor donors.
+Gastric adenocarcinoma,GSE183904,Original annotations distributed by 3CA; source = Primary_Tumor (26 donors); fibroblasts include STF1 and STF3.

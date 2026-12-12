@@ -1,0 +1,72 @@
+gene,category
+CSF2,CSF / IFN / other receptors
+CD4,CSF / IFN / other receptors
+CSF1R,CSF / IFN / other receptors
+CSF2RA,CSF / IFN / other receptors
+IFNAR1,CSF / IFN / other receptors
+CCL11,Chemokines (CXC+CC)
+CCL15,Chemokines (CXC+CC)
+CCL18,Chemokines (CXC+CC)
+CCL19,Chemokines (CXC+CC)
+CCL20,Chemokines (CXC+CC)
+CCL22,Chemokines (CXC+CC)
+CCL24,Chemokines (CXC+CC)
+CCL26,Chemokines (CXC+CC)
+CCL28,Chemokines (CXC+CC)
+CCL3,Chemokines (CXC+CC)
+CCL3L3,Chemokines (CXC+CC)
+CCL4,Chemokines (CXC+CC)
+CCL4L2,Chemokines (CXC+CC)
+CCL5,Chemokines (CXC+CC)
+CXCL1,Chemokines (CXC+CC)
+CXCL10,Chemokines (CXC+CC)
+CXCL13,Chemokines (CXC+CC)
+CXCL14,Chemokines (CXC+CC)
+CXCL17,Chemokines (CXC+CC)
+CXCL3,Chemokines (CXC+CC)
+CXCL5,Chemokines (CXC+CC)
+CXCL6,Chemokines (CXC+CC)
+CXCL8,Chemokines (CXC+CC)
+CXCL9,Chemokines (CXC+CC)
+PF4,Chemokines (CXC+CC)
+IL11,IL & IL-6-family cytokines
+IL1RN,IL & IL-6-family cytokines
+IL23A,IL & IL-6-family cytokines
+IL6,IL & IL-6-family cytokines
+IL7,IL & IL-6-family cytokines
+LIF,IL & IL-6-family cytokines
+OSM,IL & IL-6-family cytokines
+IL12RB1,IL & IL-6-family cytokines
+IL13RA1,IL & IL-6-family cytokines
+IL15RA,IL & IL-6-family cytokines
+IL17RA,IL & IL-6-family cytokines
+IL17RE,IL & IL-6-family cytokines
+IL1RAP,IL & IL-6-family cytokines
+IL20RA,IL & IL-6-family cytokines
+IL2RB,IL & IL-6-family cytokines
+IL3RA,IL & IL-6-family cytokines
+IL4R,IL & IL-6-family cytokines
+IL7R,IL & IL-6-family cytokines
+OSMR,IL & IL-6-family cytokines
+BMP2,TGF-β/BMP/activin superfamily
+BMP4,TGF-β/BMP/activin superfamily
+BMP7,TGF-β/BMP/activin superfamily
+GDF11,TGF-β/BMP/activin superfamily
+INHBA,TGF-β/BMP/activin superfamily
+INHBB,TGF-β/BMP/activin superfamily
+TGFB1,TGF-β/BMP/activin superfamily
+TGFB2,TGF-β/BMP/activin superfamily
+TGFB3,TGF-β/BMP/activin superfamily
+ACVR1,TGF-β/BMP/activin superfamily
+TGFBR1,TGF-β/BMP/activin superfamily
+TNFSF11,TNF/TNFR superfamily
+FAS,TNF/TNFR superfamily
+TNFRSF11A,TNF/TNFR superfamily
+TNFRSF11B,TNF/TNFR superfamily
+TNFRSF12A,TNF/TNFR superfamily
+TNFRSF14,TNF/TNFR superfamily
+TNFRSF18,TNF/TNFR superfamily
+TNFRSF1A,TNF/TNFR superfamily
+TNFRSF1B,TNF/TNFR superfamily
+TNFRSF25,TNF/TNFR superfamily
+TNFRSF6B,TNF/TNFR superfamily
