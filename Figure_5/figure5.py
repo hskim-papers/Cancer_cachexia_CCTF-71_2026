@@ -62,14 +62,20 @@ def main():
     cmap=plt.get_cmap('RdBu_r').copy();cmap.set_bad('#F0F0F0')
     for ax,(cohort,m) in zip(axes,matrices.items()):
         values=m.loc[order,order].values.copy()
-        im=ax.imshow(values,vmin=-1,vmax=1,cmap=cmap,interpolation='none',aspect='equal')
+        # Draw each cell as a vector shape in SVG and PDF.
+        edges=np.arange(len(order)+1)-.5
+        im=ax.pcolormesh(edges,edges,values,vmin=-1,vmax=1,cmap=cmap,
+                         shading='flat',edgecolors='none',antialiased=False,rasterized=False)
+        ax.set_xlim(-.5,len(order)-.5)
+        ax.set_ylim(len(order)-.5,-.5)
+        ax.set_aspect('equal')
         ax.set_xticks(range(len(order)),labels,rotation=65,ha='right',rotation_mode='anchor',fontsize=7)
         ax.set_yticks(range(len(order)),labels,fontsize=7)
         ax.tick_params(length=0,pad=2)
         for spine in ax.spines.values():spine.set_visible(False)
         start=0
         for name,color,style in [('G1','#0072B2','solid'),('G2','#D55E00','solid')]:
-            n=len(selected[name]);ax.add_patch(Rectangle((start-.5,start-.5),n,n,fill=False,edgecolor=color,lw=1.1,linestyle=style))
+            n=len(selected[name]);ax.add_patch(Rectangle((start-.5,start-.5),n,n,fill=False,edgecolor=color,lw=1.5,linestyle=style))
             start+=n
         ax.set_title(cohort,fontsize=10,pad=7)
         ax.text(-.52,1.04,'A' if cohort=='TCGA' else 'B',transform=ax.transAxes,fontsize=13,fontweight='bold',va='bottom')
@@ -77,6 +83,8 @@ def main():
         display.to_csv(out/f'Figure5_matrix_{cohort}.csv')
     cax=fig.add_axes([.28,.075,.5,.024])
     cb=fig.colorbar(im,cax=cax,orientation='horizontal',ticks=[-1,-.5,0,.5,1])
+    # Keep the color bar vector-based as well.
+    cb.solids.set_rasterized(False)
     cb.ax.tick_params(labelsize=8,length=2,pad=2);cb.outline.set_linewidth(.5)
     cb.set_label('Spearman ρ',fontsize=9,labelpad=3)
     for ext in ['pdf','svg','png']:
