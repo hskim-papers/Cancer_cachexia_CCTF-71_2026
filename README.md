@@ -30,8 +30,9 @@ directory does not need to be changed.
 
 ## Contents
 
-| Artifact | Python file | Starting input |
+| Artifact | Code | Starting input |
 |---|---|---|
+| Upstream analyses | `Analysis/` (Python and R; see `Analysis/README.md`) | Public bulk and single-cell expression data, source annotations, and frozen input manifests |
 | Figure 1 | `Figure_1/figure1.py` | Patient CCTF GSVA scores |
 | Figure 2 | `Figure_2/figure2.py` | Patient CCTF log-expression and gene categories |
 | Figure 3 | `Figure_3/figure3.py` | Final RNA fractions and updated-reference CCTF counts |
