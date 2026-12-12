@@ -1,6 +1,7 @@
-# CCTF-71 figure and table reproduction
+# CCTF-71 analysis and figure/table reproduction
 
-One independent Python file per figure or table. All required processed inputs are included.
+Python and R scripts cover the analyses reported in the manuscript and supplementary materials.
+Figure and table reproduction uses one independent Python file per artifact, with the required processed inputs included.
 No project-specific Python module, configuration file or style file is needed by a figure script.
 The table scripts share input files in `Tables/data/`; they do not import one another.
 
@@ -83,4 +84,3 @@ Gene categories and single-cell reference sources are included as annotation inp
 
 The scripts and inputs can be copied to a new directory and run without the original
 research workspace. The figure and table scripts require no network access. Upstream analyses require the source data specified in Analysis/README.md.
-This package has been prepared locally.
