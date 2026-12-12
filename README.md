@@ -86,4 +86,4 @@ Gene categories and single-cell reference sources are included as annotation inp
 
 The scripts and inputs can be copied to a new directory and run without the original
 research workspace. No absolute local paths, credentials or network access are needed.
-This package has been prepared locally; it has not been uploaded to GitHub.
+This package has been prepared locally.
