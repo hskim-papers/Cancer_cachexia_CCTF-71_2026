@@ -26,7 +26,7 @@ python Tables/table_s18.py
 
 In PyCharm, select the interpreter containing these packages, open the desired Python
 file, and click Run. Paths are resolved relative to the script, so the working
-directory does not need to be changed. To run everything, use `python run_all.py`.
+directory does not need to be changed.
 
 ## Contents
 
@@ -79,10 +79,9 @@ CCTF GSVA scoring was joint across five cancers within TCGA and separate by canc
 within CPTAC. Cohorts are analyzed separately. Figure 3 uses six reference populations
 and updated-reference contributions across 62 common modeled CCTF genes.
 
-`INPUTS.md` lists every required file and its columns. Internal cancer codes are
+Required input files and their descriptions are listed at the top of each script. Internal cancer codes are
 joining keys, including in CPTAC. Patient identifiers are public study identifiers.
 Gene categories and single-cell reference sources are included as annotation inputs.
-`checksums.sha256` identifies the exact distributed files.
 
 The scripts and inputs can be copied to a new directory and run without the original
 research workspace. No absolute local paths, credentials or network access are needed.
