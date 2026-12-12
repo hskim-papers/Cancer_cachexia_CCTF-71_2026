@@ -1,0 +1,7 @@
+{
+  "STAD_raw_counts": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE183nnn/GSE183904/suppl/GSE183904_RAW.tar",
+  "STAD_cell_annotations": "https://www.dropbox.com/scl/fi/859vz558nwmb9bj785b01/Meta-data_Kumar2022_Other-Models.tar.gz?rlkey=q21y52ga104yllyak8ouhd08p&dl=1",
+  "STAD_annotation_landing_page": "https://www.weizmann.ac.il/sites/3CA/othermodels",
+  "PAAD_raw_counts": "https://download.cncb.ac.cn/gsa/CRA001160/other_files/PDAC.tar.gz",
+  "PAAD_cell_annotations": "https://download.cncb.ac.cn/gsa/CRA001160/other_files/all_celltype.txt"
+}

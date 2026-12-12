@@ -1,0 +1,53 @@
+{
+  "scope": "Final manuscript and submitted supplementary analyses; response-only harmonization and clinical checks excluded",
+  "python_syntax": "passed",
+  "R_syntax": "passed",
+  "CMScaller": {
+    "TCGA_labels_matching": 288,
+    "TCGA_total": 288,
+    "CPTAC_labels_matching": 105,
+    "CPTAC_total": 105
+  },
+  "GSVA_primary": {
+    "reference_patients": 2658,
+    "classified_patients": 1883,
+    "max_absolute_score_error": 1.06e-15,
+    "max_absolute_profile_error": 6.39e-15
+  },
+  "ESTIMATE": {
+    "reference_patients": 2658,
+    "max_absolute_score_error": 0.0
+  },
+  "single_cell_selection": {
+    "COAD": 7830,
+    "HNSC": 23073,
+    "LUAD": 49195,
+    "PAAD": 33085,
+    "STAD": 111787,
+    "pancreatic_stellate_addition": 5284
+  },
+  "COAD_reference_full_rebuild": {
+    "modeled_genes": 16234,
+    "cell_types": 6,
+    "max_absolute_probability_error": 3.5e-15
+  },
+  "BayesPrism_small_execution_test": {
+    "patients": 4,
+    "modeled_genes": 258,
+    "CCTF_genes": 62,
+    "completed_initial_update_final": true,
+    "official_sampler_Z_gap": 0.0,
+    "official_sampler_theta_gap": 0.0
+  },
+  "Reactome_membership": {
+    "original_sets": 1454,
+    "CCTF_excluded_sets": 1450,
+    "all_membership_fingerprints_matched": true
+  },
+  "exporter": "Passed against saved full analysis results; regenerated numeric inputs agreed within 1.1e-11",
+  "not_rerun_in_this_packaging_task": [
+    "Full 1898-patient BayesPrism inference",
+    "Full UMI pooling for HNSC, LUAD, PAAD and STAD",
+    "All Reactome and random-set GSVA scores"
+  ]
+}
