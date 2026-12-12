@@ -54,7 +54,7 @@ GDC download URLs, file UUIDs and MD5 checksums are frozen in `manifests/CPTAC_e
 
 For expression analysis, CPTAC `tpm_unstranded` values sharing a symbol are summed in linear TPM and transformed as log2(TPM + 1). TCGA expression is not retransformed, and unexpected duplicate TCGA symbols cause an error. For BayesPrism, integer `unstranded` counts are summed by symbol. TPM is never supplied to BayesPrism.
 
-The scoring population comprises 1,911 TCGA and 747 CPTAC tumors, including unclassified tumors. The classified populations comprise 1,183 and 700 tumors. The inference manifest contains 1,898 tumors; 1,879 have the labels and count data used in Figure 3 (1,179 TCGA and 700 CPTAC). Reference updating includes all inference patients, not only the classified subset.
+The scoring population comprises 1,911 TCGA and 747 CPTAC tumors, including unclassified tumors. The classified populations comprise 1,183 and 700 tumors. The inference manifest contains 1,898 tumors (1,179 TCGA and 719 CPTAC). The 19 CPTAC tumors without subtype assignments contribute to inference and cohort-level reference updating but are excluded from subtype comparisons. Figure 3 includes 1,179 TCGA and 700 CPTAC tumors.
 
 The modeled and full-reference gene lists are frozen per cancer. They preserve the gene universe used in the final analysis, including the original bulk/reference intersection and prior high-expression filtering. The historical bulk filter excluded genes exceeding 1% of expression in more than 10% of patients in either the count or TPM representation. This release uses the resulting lists directly and does not repeat the earlier count-versus-TPM comparison. The lists are independent of the later fibroblast cell-selection revision. The CCTF contribution denominator uses the same 62 modeled genes in every cancer.
 
@@ -136,12 +136,6 @@ python 06_export_figure_table_inputs.py
 This writes `output/reproduction_inputs/Figure_1/`, etc., and `output/reproduction_inputs/Tables/data/`. It does not overwrite the published inputs by default. After checking them, copy these generated files into the corresponding repository folders, or explicitly use `--destination ..` when running from `Analysis`.
 
 The existing Python table scripts perform the downstream tests, BH corrections, ANCOVA/covariate analyses, effect sizes, group selection, threshold sensitivity, top-gene exclusion, RNA-fraction benchmarking and pathway contrasts. Clinical covariates, independent purity values, reference-source descriptions and recorded bootstrap states are supplied in the existing `Tables/data` folder and are reused by the exporter. Their public processed data are sufficient for those analyses; this folder does not redownload clinical records or infer purity measurements.
-
-The package deliberately excludes response-only GDC harmonization, BMI/cachexia-cohort checks and superseded classifiers. No manuscript or response document is edited by these scripts.
-
-## Upload
-
-Upload the whole `Analysis` folder, including `manifests`, `helpers`, `README.md` and `requirements.txt`. Do not upload local `inputs` or `output` directories. Keep the already published figure/table folders unchanged unless you intentionally replace their processed inputs.
 
 ## Validation performed for this release
 
