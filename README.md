@@ -50,10 +50,7 @@ Table 1 and Tables S23/S25 format curated source annotations. S24 sums their cel
 Tables S2/S3 retain the HC3 covariance estimator used for the saved omnibus P values;
 Table S17 retains the same estimator for the adjusted subtype contrasts.
 
-The starting data already contain GSVA and ESTIMATE scores, final subtype labels,
-and fitted BayesPrism outputs. The scripts do **not** download sequencing files,
-run GSVA/ESTIMATE, assign subtypes, rebuild single-cell references or rerun BayesPrism.
-They reproduce the figures and tables, not the complete upstream analysis.
+The figure and table scripts reproduce the reported outputs from the included processed data. Upstream analysis code is provided separately in the Analysis folder, including expression preprocessing, subtype assignment, GSVA and ESTIMATE scoring, single-cell reference construction, and BayesPrism inference. Required source data and execution instructions are described in Analysis/README.md.
 
 ## Outputs
 
@@ -84,5 +81,5 @@ joining keys, including in CPTAC. Patient identifiers are public study identifie
 Gene categories and single-cell reference sources are included as annotation inputs.
 
 The scripts and inputs can be copied to a new directory and run without the original
-research workspace. No absolute local paths, credentials or network access are needed.
+research workspace. The figure and table scripts require no network access. Upstream analyses require the source data specified in Analysis/README.md.
 This package has been prepared locally.
