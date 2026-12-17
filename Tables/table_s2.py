@@ -53,7 +53,7 @@ def bh(p):
 
 def p_text(p):
     if p >= .001:
-        return f'{p:.3f}'
+        return f'{p:.5f}'
     value, exponent = f'{p:.2e}'.split('e')
     exponent = str(int(exponent)).translate(str.maketrans('-0123456789','⁻⁰¹²³⁴⁵⁶⁷⁸⁹'))
     return value + ' × 10' + exponent

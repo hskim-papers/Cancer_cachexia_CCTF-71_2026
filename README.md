@@ -3,7 +3,7 @@
 Python and R scripts cover the analyses reported in the manuscript and supplementary materials.
 Figure and table reproduction uses one independent Python file per artifact, with the required processed inputs included.
 No project-specific Python module, configuration file or style file is needed by a figure script.
-The table scripts share input files in `Tables/data/`; they do not import one another.
+Most table scripts read files from `Tables/data/`. Table S23 uses the two patient lists in `Analysis/manifests/`.
 
 ## Run
 
@@ -23,7 +23,10 @@ python Figure_5/figure5.py
 python Figure_S1/figure_s1.py
 python Tables/table2.py
 python Tables/table_s18.py
+python Tables/table_s23.py
 ```
+
+To reproduce all figures and tables from the included inputs, run `python run_all.py`.
 
 In PyCharm, select the interpreter containing these packages, open the desired Python
 file, and click Run. Paths are resolved relative to the script, so the working
@@ -41,14 +44,15 @@ directory does not need to be changed.
 | Figure 5 | `Figure_5/figure5.py` | Subtype profiles for the 70 shared variable genes |
 | Supplementary Figure S1 | `Figure_S1/figure_s1.py` | CPTAC scores for the selected pathways |
 | Tables 1–2 | `Tables/table1.py`, `Tables/table2.py` | Gene categories; scores and gene profiles |
-| Supplementary Tables S1–S25 | `Tables/table_s1.py` … `Tables/table_s25.py` | Inputs listed at the top of each file |
+| Supplementary Tables S1–S26 | `Tables/table_s1.py` … `Tables/table_s26.py` | Inputs listed at the top of each file |
 
 ## What is recalculated
 
 The scripts recalculate the displayed tests, effect sizes, gene-enrichment counts,
 correlations, all qualifying groups, selected regression analyses, confidence intervals,
 gene-exclusion summaries and pathway-screening results from the included processed data.
-Table 1 and Tables S23/S25 format curated source annotations. S24 sums their cell counts.
+Table S23 counts CPTAC tumors at each analysis step and checks that the same classified patients and subtype labels were used for the subtype comparisons.
+Table 1 and Tables S24 and S26 format curated source annotations. Table S25 sums the cell counts for each reference population.
 Tables S2/S3 retain the HC3 covariance estimator used for the saved omnibus P values;
 Table S17 retains the same estimator for the adjusted subtype contrasts.
 
@@ -71,7 +75,9 @@ spacing differences are possible across operating systems.
 ## Data
 
 The analysis snapshot is 12 December 2026. It contains 1,183 classified TCGA and
-700 CPTAC tumors; Figure 3 uses 1,179 TCGA and 700 CPTAC tumors.
+700 classified CPTAC tumors. Figure 3 uses 1,179 TCGA and 700 CPTAC tumors.
+In CPTAC, 747 tumors were used for GSVA scoring and 719 for BayesPrism inference.
+The same 700 classified tumors were included in the subtype comparisons in Figures 1–3 (Table S23).
 
 TCGA expression is from Xena Toil and CPTAC expression is log2(GDC STAR TPM + 1).
 CCTF GSVA scoring was joint across five cancers within TCGA and separate by cancer

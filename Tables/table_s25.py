@@ -1,4 +1,4 @@
-"""Reproduce Supplementary Table S25. Mapping of original cell-type annotations to the six reference cell types.
+"""Reproduce Supplementary Table S25. Numbers of cells included in the six reference populations.
 
 Install (tested with Python 3.13.1):
     python -m pip install numpy==2.1.3 pandas==2.2.3 scipy==1.15.1 statsmodels==0.14.4 openpyxl==3.1.5
@@ -7,9 +7,10 @@ Run:
 
 Required inputs relative to this script:
     data/reference_annotations.csv: author annotation to reference-cell-type mapping and cell counts.
+    data/reference_sources.csv: source accessions and reference eligibility descriptions.
 
-This is a curated annotation table, not a statistical test. The source mapping
-is supplied as data; this script formats it and does not infer biological labels.
+Cell counts are summed from the supplied author-annotation mapping.
+The original single-cell count matrices are not required.
 Outputs: output/S25/ (S25.html, S25.tsv, S25.csv, and full-precision values).
 S18 also creates Supplementary_Table_S18.xlsx.
 Data snapshot: 12 December 2026.
@@ -36,8 +37,8 @@ PATHWAYS = {'G1':'REACTOME_TAK1_DEPENDENT_IKK_AND_NF_KAPPA_B_ACTIVATION', 'G2':'
 DATA_DIR = Path(__file__).with_name('data')
 OUTPUT_DIR = Path(__file__).parent / 'output' / 'S25'
 TABLE_ID = 'S25'
-CAPTION = 'Supplementary Table S25. Mapping of original cell-type annotations to the six reference cell types.'
-HEADERS = ['Tissue type', 'Assigned cell type', 'Original cell-type annotation', 'Number of Cells']
+CAPTION = 'Supplementary Table S25. Numbers of cells included in the six reference populations.'
+HEADERS = ['Cancer type', 'Tumor\nepithelial', 'Fibro-\nblasts', 'Myeloid', 'T/NK', 'B cell', 'Endo-\nthelial', 'Total']
 
 
 def read(name):
@@ -66,8 +67,13 @@ def export_table(rows, values):
 
 
 def table_s25():
-    d=read('reference_annotations.csv')
-    return [[r.tissue,r.cell_type,r.original_annotation,f'{r.cell_count:,}']for r in d.itertuples()],d
+    d=read('reference_annotations.csv');sources=read('reference_sources.csv');rows=[]
+    types=['Tumor epithelial','Fibroblasts','Myeloid','T/NK','B cell','Endothelial']
+    for tissue,name in zip(['Colon','Head and neck','Lung','Pancreas','Stomach'],sources.iloc[:,0]):
+        counts=d[d.tissue.eq(tissue)].groupby('cell_type').cell_count.sum().reindex(types)
+        if counts.isna().any():raise ValueError('Missing reference population')
+        rows.append([name,*[f'{int(n):,}'for n in counts],f'{int(counts.sum()):,}'])
+    return rows,d.groupby(['tissue','cell_type']).cell_count.sum().reset_index()
 
 
 if __name__ == '__main__':

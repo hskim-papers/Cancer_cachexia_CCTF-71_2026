@@ -183,7 +183,7 @@ def draw_b(fig, offset, height, cfg, means, kw):
     cmap = plt.get_cmap(h['colormap'])
     if h['vmin'] != 0 or h['vmax'] != 100:
         raise ValueError('Contribution heatmaps must retain the interpretable 0-100% color scale')
-    panel_heading(fig, cfg, offset, height, 'B', 'CCTF RNA contributions by cell type')
+    panel_heading(fig, cfg, offset, height, 'B', 'Cell-type contributions to CCTF-71 RNA expression')
     for ds, x in [('TCGA', layout['left_column_x_in']), ('CPTAC', layout['right_column_x_in'])]:
         text_inches(fig, (x + column_width / 2) * scale, offset + height - .42, ds,
                     fontsize=f['cohort_title'], fontweight='bold', ha='center', va='top')
@@ -243,7 +243,7 @@ def draw_b(fig, offset, height, cfg, means, kw):
     if cb.solids is not None:
         cb.solids.set_rasterized(False)
     cb.ax.tick_params(labelsize=f['base'], length=2, width=.5, pad=1)
-    cb.set_label('Mean contribution to modeled CCTF RNA (%)', fontsize=f['axis_label'], labelpad=2)
+    cb.set_label('Mean contribution (%)', fontsize=f['axis_label'], labelpad=2)
     cb.outline.set_linewidth(.5)
 
 

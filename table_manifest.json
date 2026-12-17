@@ -1,0 +1,241 @@
+[
+  {
+    "table": "Table1",
+    "script": "Tables/table1.py",
+    "inputs": [
+      "Tables/data/gene_categories.csv"
+    ],
+    "caption": "Table 1. Classification criteria and membership of the five CCTF-71 categories."
+  },
+  {
+    "table": "Table2",
+    "script": "Tables/table2.py",
+    "inputs": [
+      "Tables/data/cctf_scores_classified.csv",
+      "Tables/data/cctf_gene_profiles.csv"
+    ],
+    "caption": "Table 2. All qualifying cross-cancer groups in both TCGA and CPTAC."
+  },
+  {
+    "table": "S1",
+    "script": "Tables/table_s1.py",
+    "inputs": [
+      "Tables/data/patient_estimate_scores.csv"
+    ],
+    "caption": "Supplementary Table S1. Correlations of CCTF-71 GSVA scores with ESTIMATE immune and stromal scores."
+  },
+  {
+    "table": "S2",
+    "script": "Tables/table_s2.py",
+    "inputs": [
+      "Tables/data/patient_covariates.csv"
+    ],
+    "caption": "Supplementary Table S2. Clinical covariate-adjusted ANCOVA of CCTF-71 GSVA scores."
+  },
+  {
+    "table": "S3",
+    "script": "Tables/table_s3.py",
+    "inputs": [
+      "Tables/data/patient_covariates.csv"
+    ],
+    "caption": "Supplementary Table S3. Tumor purity-adjusted ANCOVA of CCTF-71 GSVA scores in TCGA."
+  },
+  {
+    "table": "S4",
+    "script": "Tables/table_s4.py",
+    "inputs": [
+      "Tables/data/cctf_scores_classified.csv",
+      "Tables/data/TCGA_random_set_scores.csv.gz",
+      "Tables/data/CPTAC_random_set_scores.csv.gz"
+    ],
+    "caption": "Supplementary Table S4. Benchmarking CCTF-71 subtype effects against pathway-matched random gene sets."
+  },
+  {
+    "table": "S5",
+    "script": "Tables/table_s5.py",
+    "inputs": [
+      "Tables/data/cctf_scores_classified.csv",
+      "Tables/data/key_gsva_contrasts.csv"
+    ],
+    "caption": "Supplementary Table S5. Median differences in original CCTF-71 GSVA scores for key subtype contrasts."
+  },
+  {
+    "table": "S6",
+    "script": "Tables/table_s6.py",
+    "inputs": [
+      "Tables/data/patient_rna_contributions.csv.gz"
+    ],
+    "caption": "Supplementary Table S6. Mean differences in final RNA fractions and updated-reference CCTF-71 contributions."
+  },
+  {
+    "table": "S7",
+    "script": "Tables/table_s7.py",
+    "inputs": [
+      "Tables/data/rna_benchmarks.csv"
+    ],
+    "caption": "Supplementary Table S7. Correlations of final fibroblast RNA fractions with ESTIMATE StromalScore."
+  },
+  {
+    "table": "S8",
+    "script": "Tables/table_s8.py",
+    "inputs": [
+      "Tables/data/rna_benchmarks.csv"
+    ],
+    "caption": "Supplementary Table S8. Correlations of final immune RNA fractions with ESTIMATE ImmuneScore."
+  },
+  {
+    "table": "S9",
+    "script": "Tables/table_s9.py",
+    "inputs": [
+      "Tables/data/rna_benchmarks.csv"
+    ],
+    "caption": "Supplementary Table S9. Correlations of final epithelial RNA fractions with independent tumor purity estimates."
+  },
+  {
+    "table": "S10",
+    "script": "Tables/table_s10.py",
+    "inputs": [
+      "Tables/data/TCGA_updated_gene_counts.csv.gz"
+    ],
+    "caption": "Supplementary Table S10. The five highest-contributing CCTF genes within each TCGA cancer type."
+  },
+  {
+    "table": "S11",
+    "script": "Tables/table_s11.py",
+    "inputs": [
+      "Tables/data/TCGA_updated_gene_counts.csv.gz"
+    ],
+    "caption": "Supplementary Table S11. Mean CCTF contribution patterns after exclusion of the top one or five genes in TCGA."
+  },
+  {
+    "table": "S12",
+    "script": "Tables/table_s12.py",
+    "inputs": [
+      "Tables/data/TCGA_updated_gene_counts.csv.gz"
+    ],
+    "caption": "Supplementary Table S12. Subtype differences in CCTF RNA contributions after top-gene exclusion in TCGA."
+  },
+  {
+    "table": "S13",
+    "script": "Tables/table_s13.py",
+    "inputs": [
+      "Tables/data/patient_rna_contributions.csv.gz"
+    ],
+    "caption": "Supplementary Table S13. Pancreatic CCTF-71 RNA contributions using the primary six-cell-type reference."
+  },
+  {
+    "table": "S14",
+    "script": "Tables/table_s14.py",
+    "inputs": [
+      "Tables/data/patient_rna_contributions.csv.gz",
+      "Tables/data/pancreas_seven_cell_patients.csv"
+    ],
+    "caption": "Supplementary Table S14. Pancreatic CCTF-71 RNA contributions after addition of 5,284 stellate cells."
+  },
+  {
+    "table": "S15",
+    "script": "Tables/table_s15.py",
+    "inputs": [
+      "Tables/data/cctf_scores_classified.csv",
+      "Tables/data/cctf_gene_profiles.csv"
+    ],
+    "caption": "Supplementary Table S15. Pairwise CCTF-71 gene-profile correlations within qualifying groups."
+  },
+  {
+    "table": "S16",
+    "script": "Tables/table_s16.py",
+    "inputs": [
+      "Tables/data/cctf_scores_classified.csv",
+      "Tables/data/cctf_gene_profiles.csv"
+    ],
+    "caption": "Supplementary Table S16. Sensitivity of cross-cancer group selection to q and correlation thresholds."
+  },
+  {
+    "table": "S17",
+    "script": "Tables/table_s17.py",
+    "inputs": [
+      "Tables/data/patient_estimate_scores.csv"
+    ],
+    "caption": "Supplementary Table S17. CCTF-71 GSVA contrasts after adjustment for ESTIMATE immune and stromal scores."
+  },
+  {
+    "table": "S18",
+    "script": "Tables/table_s18.py",
+    "inputs": [
+      "Tables/data/reactome_scores_original.csv.gz",
+      "Tables/data/s18_workbook_style.json"
+    ],
+    "caption": "Supplementary Table S18. Reactome pathway candidates in G1 and G2."
+  },
+  {
+    "table": "S19",
+    "script": "Tables/table_s19.py",
+    "inputs": [
+      "Tables/data/reactome_scores_original.csv.gz",
+      "Tables/data/reactome_scores_excluded.csv.gz",
+      "Tables/data/reactome_gene_overlap.csv"
+    ],
+    "caption": "Supplementary Table S19. Reactome programs higher in every G1 member and lower in every G2 member in both cohorts."
+  },
+  {
+    "table": "S20",
+    "script": "Tables/table_s20.py",
+    "inputs": [
+      "Tables/data/reactome_scores_original.csv.gz",
+      "Tables/data/reactome_scores_excluded.csv.gz"
+    ],
+    "caption": "Supplementary Table S20. Retention of Reactome programs after CCTF-71 gene exclusion."
+  },
+  {
+    "table": "S21",
+    "script": "Tables/table_s21.py",
+    "inputs": [
+      "Tables/data/selected_pathway_scores.csv.gz",
+      "Tables/data/pathway_bootstrap_states.json"
+    ],
+    "caption": "Supplementary Table S21. Within-cancer comparisons of TAK1-dependent IKK/NF-\u03baB activation scores between G1 members and nonmembers."
+  },
+  {
+    "table": "S22",
+    "script": "Tables/table_s22.py",
+    "inputs": [
+      "Tables/data/selected_pathway_scores.csv.gz",
+      "Tables/data/pathway_bootstrap_states.json"
+    ],
+    "caption": "Supplementary Table S22. Within-cancer comparisons of NLRP3 inflammasome scores between G2 members and nonmembers."
+  },
+  {
+    "table": "S23",
+    "script": "Tables/table_s23.py",
+    "inputs": [
+      "Analysis/manifests/reference_patients.csv",
+      "Analysis/manifests/inference_patients.csv"
+    ],
+    "caption": "Supplementary Table S23. CPTAC tumor counts by cancer type and analysis step."
+  },
+  {
+    "table": "S24",
+    "script": "Tables/table_s24.py",
+    "inputs": [
+      "Tables/data/reference_sources.csv"
+    ],
+    "caption": "Supplementary Table S24. Source datasets and eligibility for the single-cell references."
+  },
+  {
+    "table": "S25",
+    "script": "Tables/table_s25.py",
+    "inputs": [
+      "Tables/data/reference_annotations.csv",
+      "Tables/data/reference_sources.csv"
+    ],
+    "caption": "Supplementary Table S25. Numbers of cells included in the six reference populations."
+  },
+  {
+    "table": "S26",
+    "script": "Tables/table_s26.py",
+    "inputs": [
+      "Tables/data/reference_annotations.csv"
+    ],
+    "caption": "Supplementary Table S26. Mapping of original cell-type annotations to the six reference cell types."
+  }
+]
